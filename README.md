@@ -12,7 +12,7 @@ Database connection and table parameters (`db.user`, `db.password`, `db.name`, `
 The component classes and resources have been developed and tested in an Ubuntu VirtualBox environment using JDK 21+, JavaFX SDK (`javafx-sdk-25.0.2`, modules `javafx.controls` and `javafx.fxml`), and MySQL Connector/J (`mysql-connector-j-9.7.0.jar`), along with a MySQL server instance.
 
 # Usage
-Download the component `.jar` file from [here](https://github.com/SamBlinders/DAD_SamuelMontesMartel), add it to your project classpath or IDE libraries, and import `Login.JavaFX` in your application.
+Download the component `.jar` file from [here](https://github.com/SamBlinders/DAD_SamuelMontesMartel/tree/main/HelloFX.jar), add it to your project classpath or IDE libraries, and import `Login.JavaFX` in your application.
 
 The `.jar` includes the compiled classes, FXML views (`FXML.fxml`, `ConnectionSQL.fxml`, `Registro.fxml`), and component source files. You can inspect or extract its contents with:
 `jar tf <component-jar-name>.jar`
@@ -23,4 +23,4 @@ Javadoc documentation for the classes and methods under package `Login` is avail
 # Unitary tests
 Unit tests for authentication state and database properties persistence have been written using **JUnit 4.13.2**.
 
-Test source files are available [here](https://github.com/SamBlinders/DAD_SamuelMontesMartel) (only test source code files are included for test submission, without duplicating component classes).
+Test source files are available [here](https://github.com/SamBlinders/DAD_SamuelMontesMartel/tree/main/tests/LoginTest.java) (only test source code files are included for test submission, without duplicating component classes).
