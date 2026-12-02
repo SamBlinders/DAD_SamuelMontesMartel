@@ -18,9 +18,9 @@ The `.jar` includes the compiled classes, FXML views (`FXML.fxml`, `ConnectionSQ
 `jar tf <component-jar-name>.jar`
 
 # Doc
-Javadoc documentation for the classes and methods under package `Login` is available [here](https://github.com/SamBlinders/DAD_SamuelMontesMartel/tree/main/docs/javadoc).
+Javadoc documentation for the classes and methods under package `Login` is available [here](https://github.com/SamBlinders/DAD_SamuelMontesMartel/tree/main/docs/javadoc/index.html).
 
 # Unitary tests
 Unit tests for authentication state and database properties persistence have been written using **JUnit 4.13.2**.
 
-Test source files are available [here](https://github.com/SamBlinders/DAD_SamuelMontesMartel/tree/main/tests/LoginTest.java) (only test source code files are included for test submission, without duplicating component classes).
+Test source files are available [here](https://github.com/SamBlinders/DAD_SamuelMontesMartel/tree/main/test/LoginTest.java) (only test source code files are included for test submission, without duplicating component classes).
